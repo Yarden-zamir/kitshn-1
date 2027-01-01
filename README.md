@@ -2,7 +2,7 @@
 
 # KitSHn 1
 
-KitSHn 1 deploys to your own VPS. [KitSHn 2](https://github.com/Yarden-zamir/kitshn) replaces it and runs on Cloudflare. The apps that use KitSHn 1 keep working: `kitshn`'s `deploy.yml` forwards to this repo.
+KitSHn 1 deploys to your own VPS. [kitshn](https://github.com/Yarden-zamir/kitshn) replaces it: it puts your websites, apps and files online from your own Cloudflare account, and one map shows who can open each.
 
 [![release](https://img.shields.io/github/v/release/Yarden-zamir/kitshn-1?labelColor=2F3532&color=3E6B55)](https://github.com/Yarden-zamir/kitshn-1/releases)
 [![license](https://img.shields.io/github/license/Yarden-zamir/kitshn-1?labelColor=2F3532&color=3E6B55)](LICENSE)
